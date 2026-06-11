@@ -20,3 +20,12 @@ print("Checksum:", checksum)
 
 # a = input("Enter first binary: ")
 # print(int(a, 2))
+
+
+# Checksum generation uses binary addition and 1’s complement to generate an error detection code.
+# The checksum is attached to the data before transmission.
+# Example:
+# Data1 = 10101010
+# Data2 = 11001100
+
+# Checksum = 00101000

@@ -17,3 +17,9 @@ for i in data:
         count = 0
 
 print("Stuffed Data:", res)
+
+# Bit Stuffing is used to avoid confusion between data bits and flag bits during transmission.
+# After five consecutive 1s, a 0 is inserted automatically.
+# Example:
+# Input = 11111011111
+# Output = 1111100111110
